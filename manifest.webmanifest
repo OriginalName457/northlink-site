@@ -1,7 +1,7 @@
 {
   "name": "Northlink",
   "short_name": "Northlink",
-  "description": "Minnesota IT support and cybersecurity, 100% US-based.",
+  "description": "Minnesota IT support and cybersecurity, 100% Minnesota-based.",
   "start_url": "/",
   "scope": "/",
   "display": "browser",
