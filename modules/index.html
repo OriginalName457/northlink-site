@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src https://formsubmit.co; base-uri 'self'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Training module questionnaire | Northlink</title>
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="modules.css">
+  <script src="modules.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="https://northlink.mn/"><img src="../assets/brand/mark-mn.svg" alt="" width="22" height="32"><span>Northlink</span></a>
+  <span class="saved" id="saved" aria-live="polite"></span>
+</header>
+
+<main class="wrap">
+  <section class="intro">
+    <p class="eyebrow">Training modules</p>
+    <h1>Help us build your training</h1>
+    <p class="lead">Tell us what you want your staff to learn and how. There are no wrong answers, and you can skip anything you're not sure about. It takes about 10 minutes, and your answers save as you go on this computer.</p>
+    <p class="lead small">Each person fills out their own, one module idea at a time. You can come back and send another as often as you like.</p>
+  </section>
+
+  <form id="q" novalidate>
+    <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+    <fieldset class="card">
+      <legend><span class="n">1</span>About you</legend>
+      <div class="grid2">
+        <label class="f">Your name <em>required</em><input name="Name" required autocomplete="name"></label>
+        <label class="f">Your role<input name="Role" autocomplete="organization-title"></label>
+        <label class="f">Email <em>required</em><input type="email" name="email" required autocomplete="email"></label>
+        <label class="f">Phone<input type="tel" name="Phone" autocomplete="tel"></label>
+      </div>
+      <p class="q">Which area is this module for?</p>
+      <div class="opts">
+        <label><input type="radio" name="Area" value="Crime Victim Advocacy">Crime Victim Advocacy</label>
+        <label><input type="radio" name="Area" value="Parenting Time Centers">Parenting Time Centers</label>
+        <label><input type="radio" name="Area" value="Sex trafficking and youth advocacy">Sex trafficking and youth advocacy</label>
+        <label><input type="radio" name="Area" value="Agency wide (OSHA, bloodborne pathogens)">Agency wide (OSHA, bloodborne pathogens)</label>
+        <label><input type="radio" name="Area" value="Thrift stores">Thrift stores</label>
+        <label><input type="radio" name="Area" value="Other">Other</label>
+      </div>
+    </fieldset>
+
+    <fieldset class="card">
+      <legend><span class="n">2</span>The training</legend>
+      <label class="f">What is the topic? <em>required</em><input name="Topic" required placeholder="For example: answering the crisis line, confidentiality, stalking"></label>
+      <p class="q">Who takes it?</p>
+      <div class="opts">
+        <label><input type="checkbox" name="Who" value="New advocates">New advocates</label>
+        <label><input type="checkbox" name="Who" value="All advocates">All advocates</label>
+        <label><input type="checkbox" name="Who" value="Parenting time staff">Parenting time staff</label>
+        <label><input type="checkbox" name="Who" value="Volunteers">Volunteers</label>
+        <label><input type="checkbox" name="Who" value="All staff">All staff</label>
+        <label><input type="checkbox" name="Who" value="Thrift store staff">Thrift store staff</label>
+      </div>
+      <p class="q">When do they take it?</p>
+      <div class="opts">
+        <label><input type="radio" name="When" value="Once, during onboarding">Once, during onboarding</label>
+        <label><input type="radio" name="When" value="Every year">Every year</label>
+        <label><input type="radio" name="When" value="When something changes">When something changes</label>
+        <label><input type="radio" name="When" value="Not sure">Not sure</label>
+      </div>
+      <label class="f">Is it required by a funder, law or standard? If so, which one?<input name="Required by" placeholder="For example: OSHA, OJP, SVN, VOCA, or none"></label>
+      <label class="f">After this training, what should staff be able to do?<textarea name="Goal" rows="3" placeholder="For example: answer a crisis call calmly and keep the caller safe"></textarea></label>
+      <label class="f">What mistakes do new staff make most often on this?<textarea name="Common mistakes" rows="3"></textarea></label>
+    </fieldset>
+
+    <fieldset class="card">
+      <legend><span class="n">3</span>What it looks like</legend>
+      <p class="q">What would you like in it? Pick as many as you want.</p>
+      <div class="opts">
+        <label><input type="checkbox" name="Formats" value="Practice calls with real voices">Practice calls with real voices</label>
+        <label><input type="checkbox" name="Formats" value="Real situation questions">Real situation questions</label>
+        <label><input type="checkbox" name="Formats" value="Short lessons to read">Short lessons to read</label>
+        <label><input type="checkbox" name="Formats" value="Video">Video</label>
+        <label><input type="checkbox" name="Formats" value="Click on a picture">Click on a picture</label>
+        <label><input type="checkbox" name="Formats" value="Drag and match">Drag and match</label>
+        <label><input type="checkbox" name="Formats" value="Policy sign off">Policy sign off</label>
+        <label><input type="checkbox" name="Formats" value="Printable handout">Printable handout</label>
+        <label><input type="checkbox" name="Formats" value="You decide">You decide</label>
+      </div>
+      <label class="f">Describe a real call or situation you'd want staff to practice. Leave out anything that could identify a real person.<textarea name="Situation to practice" rows="4"></textarea></label>
+      <label class="f">Words or phrases your staff should use, or never use<textarea name="Language" rows="2"></textarea></label>
+    </fieldset>
+
+    <fieldset class="card">
+      <legend><span class="n">4</span>Length and passing</legend>
+      <p class="q">How long should it take?</p>
+      <div class="opts">
+        <label><input type="radio" name="Length" value="5 to 10 minutes">5 to 10 minutes</label>
+        <label><input type="radio" name="Length" value="15 to 20 minutes">15 to 20 minutes</label>
+        <label><input type="radio" name="Length" value="About 30 minutes">About 30 minutes</label>
+        <label><input type="radio" name="Length" value="45 minutes or more">45 minutes or more</label>
+        <label><input type="radio" name="Length" value="You decide">You decide</label>
+      </div>
+      <p class="q">How many questions?</p>
+      <div class="opts">
+        <label><input type="radio" name="Questions" value="5 to 10">5 to 10</label>
+        <label><input type="radio" name="Questions" value="10 to 20">10 to 20</label>
+        <label><input type="radio" name="Questions" value="More than 20">More than 20</label>
+        <label><input type="radio" name="Questions" value="You decide">You decide</label>
+      </div>
+      <p class="q">Score needed to pass</p>
+      <div class="opts">
+        <label><input type="radio" name="Pass score" value="80%">80%</label>
+        <label><input type="radio" name="Pass score" value="90%">90%</label>
+        <label><input type="radio" name="Pass score" value="100%">100%</label>
+        <label><input type="radio" name="Pass score" value="No score, just finish it">No score, just finish it</label>
+      </div>
+      <p class="q">Certificate when they finish?</p>
+      <div class="opts">
+        <label><input type="radio" name="Certificate" value="Yes, renews every year">Yes, renews every year</label>
+        <label><input type="radio" name="Certificate" value="Yes, one time">Yes, one time</label>
+        <label><input type="radio" name="Certificate" value="No">No</label>
+      </div>
+    </fieldset>
+
+    <fieldset class="card">
+      <legend><span class="n">5</span>Care and approval</legend>
+      <label class="f">Anything we should handle carefully or leave out?<textarea name="Handle with care" rows="3" placeholder="For example: content that could be hard for staff with their own experiences"></textarea></label>
+      <label class="f">Who should approve this module before staff see it?<input name="Approver"></label>
+      <label class="f">When would you like it ready?<input name="Wanted by" placeholder="For example: end of January, no rush"></label>
+    </fieldset>
+
+    <fieldset class="card">
+      <legend><span class="n">6</span>Your material</legend>
+      <p class="hint">Send us anything you already use for this training: documents, slides, handouts, videos. Please leave out anything with client names or other private details.</p>
+      <label class="f">Attach small files (documents, slides, pictures)
+        <input type="file" name="attachment" id="files" multiple accept=".pdf,.doc,.docx,.ppt,.pptx,.xls,.xlsx,.txt,.png,.jpg,.jpeg">
+      </label>
+      <p class="hint" id="filesize">Up to 10 MB in total.</p>
+      <div class="big">
+        <p class="q">Big files, like videos</p>
+        <p class="hint">Those are too big to send here. Put them in your OneDrive or SharePoint, click <b>Share</b>, type <b>kiowa@northlink.mn</b>, and send. Or paste the share link below.</p>
+        <label class="f">Share links<textarea name="Share links" rows="2" placeholder="Paste one link per line"></textarea></label>
+      </div>
+      <label class="f">Anything else we should know?<textarea name="Anything else" rows="3"></textarea></label>
+    </fieldset>
+
+    <div class="send">
+      <p class="err" id="err" hidden></p>
+      <button type="submit" class="btn" id="go">Send to Northlink</button>
+      <p class="hint">Your answers go straight to Kiowa at Northlink.</p>
+    </div>
+  </form>
+
+  <section class="done" id="done" hidden tabindex="-1">
+    <p class="eyebrow">Sent</p>
+    <h2>Thank you!</h2>
+    <p class="lead">We got your answers and we'll be in touch by email. Have another module idea? You can send another one.</p>
+    <button type="button" class="btn ghost" id="again">Send another module idea</button>
+  </section>
+</main>
+</body>
+</html>
