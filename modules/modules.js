@@ -218,7 +218,7 @@
       await api({ action: 'finish', name: v.name.trim(), email: v.email.trim(), topic, answers: answers(), links: v.links || '' });
       setProgress('Sent', 1);
 
-      $('doneemail').textContent = v.email.trim();
+      const de = $('doneemail'); if (de) de.textContent = v.email.trim();
       store.clear();
       form.hidden = true; $('restored').hidden = true; document.querySelector('.mr-hero').hidden = true;
       $('done').hidden = false; $('done').focus();
