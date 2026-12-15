@@ -221,7 +221,7 @@
       $('num').textContent = `#${num}`;
       $('doneemail').textContent = v.email.trim();
       store.clear();
-      form.hidden = true; $('restored').hidden = true;
+      form.hidden = true; $('restored').hidden = true; document.querySelector('.mr-hero').hidden = true;
       $('done').hidden = false; $('done').focus();
       savedEl.textContent = '';
       window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -244,7 +244,7 @@
     form.reset();
     fill(keep);
     store.set({ requestId, fields: keep, at: Date.now() });
-    $('done').hidden = true; form.hidden = false;
+    $('done').hidden = true; form.hidden = false; document.querySelector('.mr-hero').hidden = false;
     window.scrollTo({ top: 0, behavior: 'smooth' });
   });
 })();
