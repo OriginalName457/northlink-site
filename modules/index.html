@@ -1,162 +1,323 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src https://formsubmit.co; base-uri 'self'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src https://script.google.com https://script.googleusercontent.com https://www.googleapis.com; base-uri 'self'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="robots" content="noindex, nofollow">
-  <title>Training module questionnaire | Northlink</title>
-  <meta name="color-scheme" content="light dark">
+  <title>Training module request | Northlink</title>
+  <meta name="theme-color" content="#2446C9">
+  <meta name="color-scheme" content="light">
   <link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
   <link rel="stylesheet" href="modules.css">
   <script src="modules.js" defer></script>
 </head>
 <body>
-<header class="top">
-  <a class="brand" href="https://northlink.mn/"><img src="../assets/brand/mark-mn.svg" alt="" width="22" height="32"><span>Northlink</span></a>
-  <span class="saved" id="saved" aria-live="polite"></span>
-</header>
-
-<main class="wrap">
-  <section class="intro">
-    <p class="eyebrow">Training modules</p>
-    <h1>Help us build your training</h1>
-    <p class="lead">Tell us what you want your staff to learn and how. There are no wrong answers, and you can skip anything you're not sure about. It takes about 10 minutes, and your answers save as you go on this computer.</p>
-    <p class="lead small">Each person fills out their own, one module idea at a time. You can come back and send another as often as you like.</p>
-  </section>
-
-  <form id="q" novalidate>
-    <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-
-    <fieldset class="card">
-      <legend><span class="n">1</span>About you</legend>
-      <div class="grid2">
-        <label class="f">Your name <em>required</em><input name="Name" required autocomplete="name"></label>
-        <label class="f">Your role<input name="Role" autocomplete="organization-title"></label>
-        <label class="f">Email <em>required</em><input type="email" name="email" required autocomplete="email"></label>
-        <label class="f">Phone<input type="tel" name="Phone" autocomplete="tel"></label>
-      </div>
-      <p class="q">Which area is this module for?</p>
-      <div class="opts">
-        <label><input type="radio" name="Area" value="Crime Victim Advocacy">Crime Victim Advocacy</label>
-        <label><input type="radio" name="Area" value="Parenting Time Centers">Parenting Time Centers</label>
-        <label><input type="radio" name="Area" value="Sex trafficking and youth advocacy">Sex trafficking and youth advocacy</label>
-        <label><input type="radio" name="Area" value="Agency wide (OSHA, bloodborne pathogens)">Agency wide (OSHA, bloodborne pathogens)</label>
-        <label><input type="radio" name="Area" value="Thrift stores">Thrift stores</label>
-        <label><input type="radio" name="Area" value="Other">Other</label>
-      </div>
-    </fieldset>
-
-    <fieldset class="card">
-      <legend><span class="n">2</span>The training</legend>
-      <label class="f">What is the topic? <em>required</em><input name="Topic" required placeholder="For example: answering the crisis line, confidentiality, stalking"></label>
-      <p class="q">Who takes it?</p>
-      <div class="opts">
-        <label><input type="checkbox" name="Who" value="New advocates">New advocates</label>
-        <label><input type="checkbox" name="Who" value="All advocates">All advocates</label>
-        <label><input type="checkbox" name="Who" value="Parenting time staff">Parenting time staff</label>
-        <label><input type="checkbox" name="Who" value="Volunteers">Volunteers</label>
-        <label><input type="checkbox" name="Who" value="All staff">All staff</label>
-        <label><input type="checkbox" name="Who" value="Thrift store staff">Thrift store staff</label>
-      </div>
-      <p class="q">When do they take it?</p>
-      <div class="opts">
-        <label><input type="radio" name="When" value="Once, during onboarding">Once, during onboarding</label>
-        <label><input type="radio" name="When" value="Every year">Every year</label>
-        <label><input type="radio" name="When" value="When something changes">When something changes</label>
-        <label><input type="radio" name="When" value="Not sure">Not sure</label>
-      </div>
-      <label class="f">Is it required by a funder, law or standard? If so, which one?<input name="Required by" placeholder="For example: OSHA, OJP, SVN, VOCA, or none"></label>
-      <label class="f">After this training, what should staff be able to do?<textarea name="Goal" rows="3" placeholder="For example: answer a crisis call calmly and keep the caller safe"></textarea></label>
-      <label class="f">What mistakes do new staff make most often on this?<textarea name="Common mistakes" rows="3"></textarea></label>
-    </fieldset>
-
-    <fieldset class="card">
-      <legend><span class="n">3</span>What it looks like</legend>
-      <p class="q">What would you like in it? Pick as many as you want.</p>
-      <div class="opts">
-        <label><input type="checkbox" name="Formats" value="Practice calls with real voices">Practice calls with real voices</label>
-        <label><input type="checkbox" name="Formats" value="Real situation questions">Real situation questions</label>
-        <label><input type="checkbox" name="Formats" value="Short lessons to read">Short lessons to read</label>
-        <label><input type="checkbox" name="Formats" value="Video">Video</label>
-        <label><input type="checkbox" name="Formats" value="Click on a picture">Click on a picture</label>
-        <label><input type="checkbox" name="Formats" value="Drag and match">Drag and match</label>
-        <label><input type="checkbox" name="Formats" value="Policy sign off">Policy sign off</label>
-        <label><input type="checkbox" name="Formats" value="Printable handout">Printable handout</label>
-        <label><input type="checkbox" name="Formats" value="You decide">You decide</label>
-      </div>
-      <label class="f">Describe a real call or situation you'd want staff to practice. Leave out anything that could identify a real person.<textarea name="Situation to practice" rows="4"></textarea></label>
-      <label class="f">Words or phrases your staff should use, or never use<textarea name="Language" rows="2"></textarea></label>
-    </fieldset>
-
-    <fieldset class="card">
-      <legend><span class="n">4</span>Length and passing</legend>
-      <p class="q">How long should it take?</p>
-      <div class="opts">
-        <label><input type="radio" name="Length" value="5 to 10 minutes">5 to 10 minutes</label>
-        <label><input type="radio" name="Length" value="15 to 20 minutes">15 to 20 minutes</label>
-        <label><input type="radio" name="Length" value="About 30 minutes">About 30 minutes</label>
-        <label><input type="radio" name="Length" value="45 minutes or more">45 minutes or more</label>
-        <label><input type="radio" name="Length" value="You decide">You decide</label>
-      </div>
-      <p class="q">How many questions?</p>
-      <div class="opts">
-        <label><input type="radio" name="Questions" value="5 to 10">5 to 10</label>
-        <label><input type="radio" name="Questions" value="10 to 20">10 to 20</label>
-        <label><input type="radio" name="Questions" value="More than 20">More than 20</label>
-        <label><input type="radio" name="Questions" value="You decide">You decide</label>
-      </div>
-      <p class="q">Score needed to pass</p>
-      <div class="opts">
-        <label><input type="radio" name="Pass score" value="80%">80%</label>
-        <label><input type="radio" name="Pass score" value="90%">90%</label>
-        <label><input type="radio" name="Pass score" value="100%">100%</label>
-        <label><input type="radio" name="Pass score" value="No score, just finish it">No score, just finish it</label>
-      </div>
-      <p class="q">Certificate when they finish?</p>
-      <div class="opts">
-        <label><input type="radio" name="Certificate" value="Yes, renews every year">Yes, renews every year</label>
-        <label><input type="radio" name="Certificate" value="Yes, one time">Yes, one time</label>
-        <label><input type="radio" name="Certificate" value="No">No</label>
-      </div>
-    </fieldset>
-
-    <fieldset class="card">
-      <legend><span class="n">5</span>Care and approval</legend>
-      <label class="f">Anything we should handle carefully or leave out?<textarea name="Handle with care" rows="3" placeholder="For example: content that could be hard for staff with their own experiences"></textarea></label>
-      <label class="f">Who should approve this module before staff see it?<input name="Approver"></label>
-      <label class="f">When would you like it ready?<input name="Wanted by" placeholder="For example: end of January, no rush"></label>
-    </fieldset>
-
-    <fieldset class="card">
-      <legend><span class="n">6</span>Your material</legend>
-      <p class="hint">Send us anything you already use for this training: documents, slides, handouts, videos. Please leave out anything with client names or other private details.</p>
-      <label class="f">Attach small files (documents, slides, pictures)
-        <input type="file" name="attachment" id="files" multiple accept=".pdf,.doc,.docx,.ppt,.pptx,.xls,.xlsx,.txt,.png,.jpg,.jpeg">
-      </label>
-      <p class="hint" id="filesize">Up to 10 MB in total.</p>
-      <div class="big">
-        <p class="q">Big files, like videos</p>
-        <p class="hint">Those are too big to send here. Put them in your OneDrive or SharePoint, click <b>Share</b>, type <b>kiowa@northlink.mn</b>, and send. Or paste the share link below.</p>
-        <label class="f">Share links<textarea name="Share links" rows="2" placeholder="Paste one link per line"></textarea></label>
-      </div>
-      <label class="f">Anything else we should know?<textarea name="Anything else" rows="3"></textarea></label>
-    </fieldset>
-
-    <div class="send">
-      <p class="err" id="err" hidden></p>
-      <button type="submit" class="btn" id="go">Send to Northlink</button>
-      <p class="hint">Your answers go straight to Kiowa at Northlink.</p>
+  <header class="site-header">
+    <div class="container site-header-inner">
+      <a class="brand" href="https://northlink.mn/">
+        <span class="brand-logo"><img class="th-light" src="../assets/brand/logo-mn-horizontal.svg" alt="Northlink" width="157" height="32"><img class="th-dark" src="../assets/brand/logo-mn-horizontal-dark.svg" alt="Northlink" width="157" height="32"></span>
+      </a>
+      <span class="mr-saved" id="saved" aria-live="polite"></span>
     </div>
-  </form>
+  </header>
 
-  <section class="done" id="done" hidden tabindex="-1">
-    <p class="eyebrow">Sent</p>
-    <h2>Thank you!</h2>
-    <p class="lead">We got your answers and we'll be in touch by email. Have another module idea? You can send another one.</p>
-    <button type="button" class="btn ghost" id="again">Send another module idea</button>
-  </section>
-</main>
+  <main class="mr" id="main">
+    <section class="mr-hero">
+      <p class="mr-kicker">Training module request</p>
+      <h1>Fill out this form and we'll get started on your training.</h1>
+      <p class="mr-lead">Tell us what you want your staff to learn. <strong>If you're not sure how to answer something, just leave it blank.</strong> Only your name and email are required.</p>
+      <ol class="mr-steps">
+        <li><b>1</b><span>Fill it out. It takes about 10 minutes.</span></li>
+        <li><b>2</b><span>Send it. You get a request number and you're in line.</span></li>
+        <li><b>3</b><span>We build it and send it to you to check before your staff see it.</span></li>
+      </ol>
+    </section>
+
+    <div class="mr-restored" id="restored" hidden>
+      <p>We saved what you started earlier on this computer.</p>
+      <button type="button" class="btn btn--secondary btn--sm" id="startover">Start a blank form</button>
+    </div>
+
+    <form id="q" novalidate autocomplete="on">
+      <input type="text" name="_honey" class="mr-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+      <fieldset class="mr-card" data-section="About you">
+        <legend><span class="mr-n">1</span>About you</legend>
+        <div class="mr-grid2">
+          <label class="mr-f"><span>Your name <span class="mr-tag req">Required</span></span><input name="name" data-q="Name" required autocomplete="name"></label>
+          <label class="mr-f"><span>Your email <span class="mr-tag req">Required</span></span><input type="email" name="email" data-q="Email" required autocomplete="email"></label>
+          <label class="mr-f"><span>Your job title <span class="mr-tag">Optional</span></span><input name="title" data-q="Job title" autocomplete="organization-title"></label>
+          <label class="mr-f"><span>Phone <span class="mr-tag">Optional</span></span><input type="tel" name="phone" data-q="Phone" autocomplete="tel"></label>
+        </div>
+        <label class="mr-f"><span>Which program or part of Someplace Safe is this training for? <span class="mr-tag">Optional</span></span><input name="program" data-q="Program" placeholder="Example: crisis line, thrift store, all staff"></label>
+      </fieldset>
+
+      <fieldset class="mr-card" data-section="The topic">
+        <legend><span class="mr-n">2</span>What is the training about?</legend>
+        <div class="mr-q">
+          <p class="mr-ql">Do you know what you want this training to be about?</p>
+          <div class="mr-opts" data-q="Do they know the topic?">
+            <label><input type="radio" name="know" value="Yes, I have a topic">Yes, I have a topic</label>
+            <label><input type="radio" name="know" value="I have a rough idea">I have a rough idea</label>
+            <label><input type="radio" name="know" value="Not yet, I need ideas">Not yet, I need ideas</label>
+            <label><input type="radio" name="know" value="I'll send my material. You decide.">I'll send my material. You decide.</label>
+          </div>
+        </div>
+        <label class="mr-f">Topic or title<input name="topic" data-q="Topic" placeholder="Example: Answering a crisis call"></label>
+
+        <div class="mr-q">
+          <p class="mr-ql">Need ideas? Check any topics your staff could use.</p>
+          <p class="mr-hint">Pick as many as you like. Each one could become its own training.</p>
+          <div class="mr-ideas" data-q="Topic ideas they checked">
+            <div class="mr-idea-group">
+              <p class="mr-gl">Crisis line and advocacy</p>
+              <div class="mr-opts">
+                <label><input type="checkbox" name="ideas" value="Answering a crisis call">Answering a crisis call</label>
+                <label><input type="checkbox" name="ideas" value="Safety planning">Safety planning</label>
+                <label><input type="checkbox" name="ideas" value="Confidentiality">Confidentiality</label>
+                <label><input type="checkbox" name="ideas" value="Orders for Protection and HROs">Orders for Protection and HROs</label>
+                <label><input type="checkbox" name="ideas" value="Going to the hospital with a survivor">Going to the hospital with a survivor</label>
+                <label><input type="checkbox" name="ideas" value="Stalking">Stalking</label>
+                <label><input type="checkbox" name="ideas" value="Abuse in later life">Abuse in later life</label>
+                <label><input type="checkbox" name="ideas" value="Labor trafficking">Labor trafficking</label>
+                <label><input type="checkbox" name="ideas" value="Mandated reporting">Mandated reporting</label>
+                <label><input type="checkbox" name="ideas" value="Trauma informed care">Trauma informed care</label>
+                <label><input type="checkbox" name="ideas" value="Taking care of yourself and avoiding burnout">Taking care of yourself and avoiding burnout</label>
+              </div>
+            </div>
+            <div class="mr-idea-group">
+              <p class="mr-gl">Supervised visits and exchanges (PTC)</p>
+              <div class="mr-opts">
+                <label><input type="checkbox" name="ideas" value="Safe exchanges">Safe exchanges</label>
+                <label><input type="checkbox" name="ideas" value="Supervised visit rules">Supervised visit rules</label>
+                <label><input type="checkbox" name="ideas" value="When to stop a visit">When to stop a visit</label>
+                <label><input type="checkbox" name="ideas" value="Writing visit notes">Writing visit notes</label>
+              </div>
+            </div>
+            <div class="mr-idea-group">
+              <p class="mr-gl">Sex trafficking and youth</p>
+              <div class="mr-opts">
+                <label><input type="checkbox" name="ideas" value="Signs of sex trafficking">Signs of sex trafficking</label>
+                <label><input type="checkbox" name="ideas" value="Talking with teens">Talking with teens</label>
+                <label><input type="checkbox" name="ideas" value="Trafficking in Native communities">Trafficking in Native communities</label>
+              </div>
+            </div>
+            <div class="mr-idea-group">
+              <p class="mr-gl">Whole agency</p>
+              <div class="mr-opts">
+                <label><input type="checkbox" name="ideas" value="Bloodborne pathogens">Bloodborne pathogens</label>
+                <label><input type="checkbox" name="ideas" value="OSHA workplace safety">OSHA workplace safety</label>
+                <label><input type="checkbox" name="ideas" value="Emergency and fire plan">Emergency and fire plan</label>
+                <label><input type="checkbox" name="ideas" value="Using Learn365 and Teams">Using Learn365 and Teams</label>
+              </div>
+            </div>
+            <div class="mr-idea-group">
+              <p class="mr-gl">Thrift stores</p>
+              <div class="mr-opts">
+                <label><input type="checkbox" name="ideas" value="Handling donations safely">Handling donations safely</label>
+                <label><input type="checkbox" name="ideas" value="Register and cash">Register and cash</label>
+                <label><input type="checkbox" name="ideas" value="What to do if a shopper needs help">What to do if a shopper needs help</label>
+                <label><input type="checkbox" name="ideas" value="Other" data-other="ideas_other">Other idea</label>
+              </div>
+            </div>
+          </div>
+          <input class="mr-other" name="ideas_other" placeholder="Type your idea" hidden>
+        </div>
+
+        <div class="mr-prompts">
+          <p class="mr-ql">These questions help us find good ideas. Answer any you can.</p>
+          <label class="mr-f">What do you have to explain to new staff over and over?<textarea name="p_repeat" data-q="What they explain over and over" rows="2"></textarea></label>
+          <label class="mr-f">What mistake do you most want new staff to stop making?<textarea name="p_mistake" data-q="Mistake to stop" rows="2"></textarea></label>
+          <label class="mr-f">What situation makes new staff the most nervous?<textarea name="p_nervous" data-q="What makes staff nervous" rows="2"></textarea></label>
+          <label class="mr-f">What do you wish every new staff member knew on their first day?<textarea name="p_dayone" data-q="What they should know on day one" rows="2"></textarea></label>
+          <label class="mr-f">Tell us about a real call or situation staff could learn from.<span class="mr-sub">Leave out names and anything that could identify someone.</span><textarea name="p_story" data-q="A real situation to learn from" rows="4"></textarea></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="mr-card" data-section="Who takes it">
+        <legend><span class="mr-n">3</span>Who takes it</legend>
+        <div class="mr-q">
+          <p class="mr-ql">Who is this training for? <span class="mr-hint-inline">Check all that fit.</span></p>
+          <div class="mr-opts" data-q="Who takes it">
+            <label><input type="checkbox" name="who" value="New staff">New staff</label>
+            <label><input type="checkbox" name="who" value="All advocates">All advocates</label>
+            <label><input type="checkbox" name="who" value="Volunteers">Volunteers</label>
+            <label><input type="checkbox" name="who" value="PTC staff">PTC staff</label>
+            <label><input type="checkbox" name="who" value="Thrift store staff">Thrift store staff</label>
+            <label><input type="checkbox" name="who" value="Everyone">Everyone</label>
+            <label><input type="checkbox" name="who" value="Other" data-other="who_other">Other</label>
+          </div>
+          <input class="mr-other" name="who_other" placeholder="Who else?" hidden>
+        </div>
+        <div class="mr-q">
+          <p class="mr-ql">When should they take it?</p>
+          <div class="mr-opts" data-q="When they take it">
+            <label><input type="radio" name="when" value="When they start">When they start</label>
+            <label><input type="radio" name="when" value="Once a year">Once a year</label>
+            <label><input type="radio" name="when" value="Just once">Just once</label>
+            <label><input type="radio" name="when" value="Other" data-other="when_other">Other</label>
+          </div>
+          <input class="mr-other" name="when_other" placeholder="Example: every 6 months" hidden>
+        </div>
+        <div class="mr-q">
+          <p class="mr-ql">Is this training required by a law, grant or rule?</p>
+          <div class="mr-opts" data-q="Required by a law, grant or rule">
+            <label><input type="radio" name="law" value="Yes" data-other="law_which">Yes</label>
+            <label><input type="radio" name="law" value="No">No</label>
+            <label><input type="radio" name="law" value="Not sure">Not sure</label>
+          </div>
+          <input class="mr-other" name="law_which" placeholder="Which one? Example: OSHA, VOCA, a grant" hidden>
+        </div>
+        <label class="mr-f">When they finish, what should they be able to do?<textarea name="goal" data-q="Goal" rows="3" placeholder="Example: Answer a crisis call calmly and help the caller make a safety plan."></textarea></label>
+      </fieldset>
+
+      <fieldset class="mr-card" data-section="What it looks like">
+        <legend><span class="mr-n">4</span>What it looks like</legend>
+        <div class="mr-q">
+          <p class="mr-ql">What should be in it? <span class="mr-hint-inline">Check all that sound good.</span></p>
+          <div class="mr-tiles" data-q="What should be in it">
+            <label><input type="checkbox" name="formats" value="Practice calls"><span><b>Practice calls</b>Staff hear a caller and choose what to say back.</span></label>
+            <label><input type="checkbox" name="formats" value="Video scenes"><span><b>Video scenes</b>Short, realistic videos like the crisis line one we showed you.</span></label>
+            <label><input type="checkbox" name="formats" value="What would you do?"><span><b>"What would you do?"</b>We describe a situation. Staff pick the best next step.</span></label>
+            <label><input type="checkbox" name="formats" value="Quiz questions"><span><b>Quiz questions</b>Simple questions to check what they learned.</span></label>
+            <label><input type="checkbox" name="formats" value="Short reading"><span><b>Short reading</b>Quick pages, a few sentences each.</span></label>
+            <label><input type="checkbox" name="formats" value="Click on a picture"><span><b>Click on a picture</b>Staff click parts of a picture to learn about them.</span></label>
+            <label><input type="checkbox" name="formats" value="Drag and match"><span><b>Drag and match</b>Staff drag items to where they belong.</span></label>
+            <label><input type="checkbox" name="formats" value="Your own videos"><span><b>Your own videos</b>We add videos you already have.</span></label>
+            <label><input type="checkbox" name="formats" value="Policy sign off"><span><b>Policy sign off</b>Staff read a policy and sign that they read it.</span></label>
+            <label><input type="checkbox" name="formats" value="Printable handout"><span><b>Printable handout</b>A page they can print and keep.</span></label>
+            <label><input type="checkbox" name="formats" value="You decide"><span><b>You decide</b>Pick whatever works best.</span></label>
+            <label><input type="checkbox" name="formats" value="Other" data-other="formats_other"><span><b>Other</b>Something else you have in mind.</span></label>
+          </div>
+          <input class="mr-other" name="formats_other" placeholder="What else should be in it?" hidden>
+        </div>
+        <label class="mr-f">Is there a training you've seen and liked? Tell us what it was or paste a link.<textarea name="liked" data-q="A training they liked" rows="2"></textarea></label>
+        <label class="mr-f">Is there anything you did not like in past trainings?<textarea name="disliked" data-q="What they did not like before" rows="2"></textarea></label>
+      </fieldset>
+
+      <fieldset class="mr-card" data-section="Length and scoring">
+        <legend><span class="mr-n">5</span>Length and scoring</legend>
+        <div class="mr-q">
+          <p class="mr-ql">How long should it take?</p>
+          <div class="mr-opts" data-q="How long">
+            <label><input type="radio" name="length" value="5 to 10 minutes">5 to 10 minutes</label>
+            <label><input type="radio" name="length" value="15 to 20 minutes">15 to 20 minutes</label>
+            <label><input type="radio" name="length" value="About 30 minutes">About 30 minutes</label>
+            <label><input type="radio" name="length" value="45 minutes or more">45 minutes or more</label>
+            <label><input type="radio" name="length" value="You decide">You decide</label>
+            <label><input type="radio" name="length" value="Other" data-other="length_other">Other</label>
+          </div>
+          <input class="mr-other" name="length_other" placeholder="Example: 25 minutes" hidden>
+        </div>
+        <div class="mr-q">
+          <p class="mr-ql">How many questions?</p>
+          <div class="mr-opts" data-q="How many questions">
+            <label><input type="radio" name="questions" value="5 or fewer">5 or fewer</label>
+            <label><input type="radio" name="questions" value="5 to 10">5 to 10</label>
+            <label><input type="radio" name="questions" value="10 to 20">10 to 20</label>
+            <label><input type="radio" name="questions" value="More than 20">More than 20</label>
+            <label><input type="radio" name="questions" value="You decide">You decide</label>
+            <label><input type="radio" name="questions" value="Other" data-other="questions_other">Other</label>
+          </div>
+          <input class="mr-other" name="questions_other" placeholder="Type a number. Example: 12" hidden>
+        </div>
+        <div class="mr-q">
+          <p class="mr-ql">What score do they need to pass?</p>
+          <div class="mr-opts" data-q="Score to pass">
+            <label><input type="radio" name="pass" value="70%">70%</label>
+            <label><input type="radio" name="pass" value="80%">80%</label>
+            <label><input type="radio" name="pass" value="90%">90%</label>
+            <label><input type="radio" name="pass" value="100%">100%</label>
+            <label><input type="radio" name="pass" value="No score, they just finish it">No score, they just finish it</label>
+            <label><input type="radio" name="pass" value="You decide">You decide</label>
+            <label><input type="radio" name="pass" value="Other" data-other="pass_other">Other</label>
+          </div>
+          <input class="mr-other" name="pass_other" placeholder="Type a score. Example: 75%" hidden>
+        </div>
+        <div class="mr-q">
+          <p class="mr-ql">If they don't pass, can they try again?</p>
+          <div class="mr-opts" data-q="Retakes">
+            <label><input type="radio" name="retake" value="Yes, as many times as they need">Yes, as many times as they need</label>
+            <label><input type="radio" name="retake" value="No">No</label>
+            <label><input type="radio" name="retake" value="You decide">You decide</label>
+            <label><input type="radio" name="retake" value="Other" data-other="retake_other">Other</label>
+          </div>
+          <input class="mr-other" name="retake_other" placeholder="Example: up to 3 tries" hidden>
+        </div>
+        <div class="mr-q">
+          <p class="mr-ql">Should they get a certificate when they finish?</p>
+          <div class="mr-opts" data-q="Certificate">
+            <label><input type="radio" name="cert" value="Yes">Yes</label>
+            <label><input type="radio" name="cert" value="No">No</label>
+            <label><input type="radio" name="cert" value="You decide">You decide</label>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset class="mr-card" data-section="Words to use">
+        <legend><span class="mr-n">6</span>Words to use</legend>
+        <p class="mr-hint">Help us use the right words. Put one word or phrase on each line.</p>
+        <div class="mr-words">
+          <label class="mr-f mr-use"><span class="mr-wl"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>Words staff <em>should</em> use</span><textarea name="words_use" data-q="Words staff SHOULD use" rows="5" placeholder="Example:&#10;survivor&#10;You're not alone."></textarea></label>
+          <label class="mr-f mr-never"><span class="mr-wl"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg>Words staff should <em>never</em> use</span><textarea name="words_never" data-q="Words staff should NEVER use" rows="5" placeholder="Example:&#10;Why didn't you just leave?"></textarea></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="mr-card" data-section="Timing and approval">
+        <legend><span class="mr-n">7</span>Timing and approval</legend>
+        <div class="mr-q">
+          <p class="mr-ql">When do you need it?</p>
+          <div class="mr-opts" data-q="When they need it">
+            <label><input type="radio" name="due" value="As soon as possible">As soon as possible</label>
+            <label><input type="radio" name="due" value="Within a month">Within a month</label>
+            <label><input type="radio" name="due" value="In 2 to 3 months">In 2 to 3 months</label>
+            <label><input type="radio" name="due" value="No rush">No rush</label>
+            <label><input type="radio" name="due" value="By a certain date" data-other="due_date">By a certain date</label>
+          </div>
+          <input class="mr-other" name="due_date" placeholder="Type the date. Example: March 1" hidden>
+        </div>
+        <label class="mr-f">Who needs to approve it before staff see it?<input name="approver" data-q="Who approves it" placeholder="Example: Sheila"></label>
+        <label class="mr-f">Is there anything we should be careful with or leave out?<textarea name="care" data-q="Be careful with or leave out" rows="3" placeholder="Example: graphic details that could upset staff who have been through abuse themselves."></textarea></label>
+      </fieldset>
+
+      <fieldset class="mr-card" data-section="Material">
+        <legend><span class="mr-n">8</span>Send your material</legend>
+        <p class="mr-hint">Send anything you already use for this training: documents, slides, handouts or videos. Big files are fine, up to 5 GB each. <strong>Please don't send anything with client names or private details.</strong></p>
+        <div class="mr-drop" id="drop">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>
+          <p><b>Drag files here</b> or</p>
+          <label class="btn btn--secondary btn--sm mr-pick">Choose files<input type="file" id="files" multiple></label>
+        </div>
+        <ul class="mr-files" id="filelist"></ul>
+        <p class="mr-hint mr-small">If you leave this page, you'll need to add your files again. Your typed answers stay saved.</p>
+        <label class="mr-f">Have a link instead? Paste it here.<span class="mr-sub">OneDrive, SharePoint, YouTube or anything else. One link per line.</span><textarea name="links" data-q="Links" rows="2"></textarea></label>
+        <label class="mr-f">Anything else we should know?<textarea name="extra" data-q="Anything else" rows="3"></textarea></label>
+      </fieldset>
+
+      <div class="mr-send">
+        <div class="mr-progress" id="progress" hidden>
+          <p id="progresstext">Sending...</p>
+          <div class="mr-bar"><span id="progressbar"></span></div>
+        </div>
+        <p class="mr-err" id="err" role="alert" hidden></p>
+        <button type="submit" class="btn btn--primary mr-go" id="go">Send to Northlink</button>
+        <p class="mr-hint">Your answers go only to Northlink.</p>
+      </div>
+    </form>
+
+    <section class="mr-done" id="done" hidden tabindex="-1">
+      <svg class="mr-check" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30"/><path d="M20 33l8 8 16-17"/></svg>
+      <p class="mr-kicker">Sent</p>
+      <h2>Thank you! Your request number is <span id="num">#1</span>.</h2>
+      <p class="mr-lead">We work on requests in the order they come in. We'll email you at <b id="doneemail"></b> if we have questions.</p>
+      <div class="mr-done-btns">
+        <button type="button" class="btn btn--primary" id="again">Send another request</button>
+        <a class="btn btn--secondary" href="https://northlink.mn/">Go to northlink.mn</a>
+      </div>
+    </section>
+  </main>
 </body>
 </html>
