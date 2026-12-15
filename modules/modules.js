@@ -200,7 +200,7 @@
     progress.hidden = false;
     setProgress('Starting...', 0.03);
     try {
-      const { num } = await api({ action: 'begin', name: v.name.trim(), email: v.email.trim(), title: v.title || '', phone: v.phone || '', program, topic });
+      await api({ action: 'begin', name: v.name.trim(), email: v.email.trim(), title: v.title || '', phone: v.phone || '', program, topic });
       const todo = files.filter((f) => !uploaded.has(fileKey(f)));
       const total = todo.reduce((n, f) => n + f.size, 0) || 1;
       let doneBytes = 0;
@@ -218,7 +218,6 @@
       await api({ action: 'finish', name: v.name.trim(), email: v.email.trim(), topic, answers: answers(), links: v.links || '' });
       setProgress('Sent', 1);
 
-      $('num').textContent = `#${num}`;
       $('doneemail').textContent = v.email.trim();
       store.clear();
       form.hidden = true; $('restored').hidden = true; document.querySelector('.mr-hero').hidden = true;
